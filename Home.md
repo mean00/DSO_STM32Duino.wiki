@@ -1,3 +1,4 @@
-Welcome to the DSO_STM32Duino wiki!
+# DSO STM32 duino
 
-[buildEnv] Building it yourself (onlinux)
+* [two](usb) different flavors : usb and not usb
+* [buildEnv](buildEnv) : building it yourself on linux
