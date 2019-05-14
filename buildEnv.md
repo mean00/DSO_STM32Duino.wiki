@@ -29,9 +29,13 @@ SET(PLATFORM_PATH "/home/fx/Arduino/hardware/arduino/")
 SET(PLATFORM_TOOLCHAIN_PATH "/home/fx/.arduino15/packages/arduino/tools/arm-none-eabi-gcc/4.8.3-2014q1/bin/")
 
 Replace "fx" by your user name
+
 `mkdir build`
+
 `cd build`
+
 `cmake ..`
+
 `make`
 
 you should have a dsoxxxx.elf
