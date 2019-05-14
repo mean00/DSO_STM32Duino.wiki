@@ -5,7 +5,7 @@ The code can be built for 2 versions :
 
 If you can do the mod, the usb version is much better.
 
-See here for details : [http://goingbacktoelectronic.blogspot.com/2019/01/dso-shell-rewired-rotary-encoder-buttons.html](blog)
+See here for details : [blog](http://goingbacktoelectronic.blogspot.com/2019/01/dso-shell-rewired-rotary-encoder-buttons.html)
 
 NB: I added on top of that a small hw debouncer for high speed rotary movement, not really needed for low speed
 
