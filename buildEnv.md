@@ -16,7 +16,7 @@ That project is using arduino-cmake-stm32, you need to setup the arduino ide, th
 ## Configure Arduino ide for stm32:
 Start the ide, in board manager  install "Arduino SAM board (cortex m3), that will install the toolchain
 It should end up in 
-_$HOME/.arduino15/packages/arduino/tools/arm-none-eabi-gcc/4.8.3-2014q1/bin/ _
+_$HOME/.arduino15/packages/arduino/tools/arm-none-eabi-gcc/4.8.3-2014q1/bin/_
 ## Compilation
 Checkout the project
 
@@ -24,13 +24,15 @@ Checkout the project
 
 edit CMakeLists to point to your path (PLATFORM_PATH & TOOLCHAIN_PATH)
 
-mkdir build
+i.e. the default value is 
+SET(PLATFORM_PATH "/home/fx/Arduino/hardware/arduino/")
+SET(PLATFORM_TOOLCHAIN_PATH "/home/fx/.arduino15/packages/arduino/tools/arm-none-eabi-gcc/4.8.3-2014q1/bin/")
 
-cd build
-
-cmake ..
-
-make
+Replace "fx" by your user name
+`mkdir build`
+`cd build`
+`cmake ..`
+`make`
 
 you should have a dsoxxxx.elf
 
