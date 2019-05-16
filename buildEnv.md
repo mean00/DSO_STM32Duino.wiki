@@ -21,23 +21,17 @@ Start the ide, in board manager  install "Arduino SAM board (cortex m3), that wi
 It should end up in 
 _$HOME/.arduino15/packages/arduino/tools/arm-none-eabi-gcc/4.8.3-2014q1/bin/_
 ## Compilation
-Checkout the project
+Checkout the project and fetch the submodules if you didnt use --recurse-submodules
 
 `git submodule update --init`
 
-edit CMakeLists to point to your path (PLATFORM_PATH & TOOLCHAIN_PATH)
+edit CMakeLists to point to your path (PLATFORM_PATH & TOOLCHAIN_PATH) or specify them through cmake (see later)
 
-i.e. the default value is 
+i.e. the default values are
 
 SET(PLATFORM_PATH "/home/fx/Arduino/hardware/arduino/")
 
 SET(PLATFORM_TOOLCHAIN_PATH "/home/fx/.arduino15/packages/arduino/tools/arm-none-eabi-gcc/4.8.3-2014q1/bin/")
-
-You can either modify the default value or use
-`cmake -DPLATFORM_PATH=xxxx -DPLATFORM_TOOLCHAIN_PATH=yyyy etc....` later on
-
-By default the code generated is for the USB version
-If you have the vanilla hardware use `cmake -DDUSE_VANILLA_HW=True xxxxxx ..`
 
 `mkdir build`
 
@@ -47,7 +41,7 @@ If you have the vanilla hardware use `cmake -DDUSE_VANILLA_HW=True xxxxxx ..`
 
 with OPTIONS
 
-* -DDUSE_VANILLA_HW=True  if you have the vanilla hardware
+* -DDUSE_VANILLA_HW=True  if you have the vanilla hardware, else the USB version will be built
 * -DPLATFORM_PATH=xxxx -DPLATFORM_TOOLCHAIN_PATH=yyyy  if you want to specify the paths without changing the cmakelists
 
 `make`
