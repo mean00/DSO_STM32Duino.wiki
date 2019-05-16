@@ -13,6 +13,9 @@ That project is using arduino-cmake-stm32, you need to setup the arduino ide, th
 
 `git clone  https://github.com/rogerclarkmelbourne/Arduino_STM32.git arduino`
 
+/!\ Important : The path where stm32duino is MUST end up by arduino. It's a limitation of arduino-cmake-stm32
+You can put it wherever you want, as long as it ends up by arduino
+
 ## Configure Arduino ide for stm32:
 Start the ide, in board manager  install "Arduino SAM board (cortex m3), that will install the toolchain
 It should end up in 
