@@ -25,19 +25,30 @@ Checkout the project
 edit CMakeLists to point to your path (PLATFORM_PATH & TOOLCHAIN_PATH)
 
 i.e. the default value is 
+
 SET(PLATFORM_PATH "/home/fx/Arduino/hardware/arduino/")
+
 SET(PLATFORM_TOOLCHAIN_PATH "/home/fx/.arduino15/packages/arduino/tools/arm-none-eabi-gcc/4.8.3-2014q1/bin/")
 
-Replace "fx" by your user name
+You can either modify the default value or use
+`cmake -DPLATFORM_PATH=xxxx -DPLATFORM_TOOLCHAIN_PATH=yyyy etc....` later on
+
+By default the code generated is for the USB version
+If you have the vanilla hardware use `cmake -DDUSE_VANILLA_HW=True xxxxxx ..`
 
 `mkdir build`
 
 `cd build`
 
-`cmake ..`
+`cmake [OPTIONS] ..`
+
+with OPTIONS
+
+* -DDUSE_VANILLA_HW=True  if you have the vanilla hardware
+* -DPLATFORM_PATH=xxxx -DPLATFORM_TOOLCHAIN_PATH=yyyy  if you want to specify the paths without changing the cmakelists
 
 `make`
 
-you should have a dsoxxxx.elf
+you should have a dso150_usb.elf or dso150_vanilla.elf depending which flavor you chose
 
 _
