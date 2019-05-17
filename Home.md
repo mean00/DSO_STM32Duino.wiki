@@ -4,4 +4,4 @@ The code should automatically detect the 2 screens available in the wild : ILI93
 
 * [two](usb) different flavors : usb and not usb
 * [buildEnv](buildEnv) : building the firmware ( linux )
-* [flashing](flashing) : Flashing the new firmware (linux)
+* [flashing](flashing) : Flashing the new firmware (linux) or reverting to stock firmware
