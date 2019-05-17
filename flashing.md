@@ -1,3 +1,4 @@
+
 # Flashing
 There are 2 files to flash :+1:
 * The bootloader : Any bluepill bootloader will do, i've uploaded one in the download section (pb7_nowait.elf)
@@ -5,6 +6,15 @@ You only need to do it once
 * The firmware itself
 
 If you did the usb mod, you can probably do a firmware upgrade through usb later on.
+
+## Power supply warning (important!)
+
+Never ever power the DSO both through SWD and through its native power supply at the same time.
+
+That might burn something
+
+For flashing operation, powering it through STLink / Blackmagic is enough, don't power on the board
+
 
 ## Flashing with blackmagic
 
@@ -32,4 +42,16 @@ convert the elf to bin
 `st-flash write pb7_nowait.bin 0x8000000`
 
 `st-flash write Dso150.bin     0x8200000`
+
+## Reverting to vanilla/stock formware (STLink v2)
+Download firmware from jyetech and unzip it
+
+Power the board through SWD, dont switch it on !
+
+`st-flash --format ihex write 113-15001-064.hex`
+
+(replace the xxxx.hex by the correct name)
+
+You shouldnt have issue with serial number as we dont modify the e2prom, but i'm not 100% sure
+
 
