@@ -9,4 +9,4 @@ You can use simple dupont connectors slightly angled, there is enough room there
 
 /!\ NB : Make sure you never connect both the DSO power supply AND the SWD power supply at the same time /!\
 
-[[https://github.com/mean00/DSO_STM32Duin/blob/master/wiki/swd.jpg|alt=swd]]
+[[https://github.com/mean00/DSO_STM32Duino/blob/master/wiki/swd.jpg|alt=swd]]
