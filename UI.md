@@ -5,6 +5,6 @@
 * OK        : Select between single shot capture & continuous capture
 * Rotary    : Capture again in single shot mode
 
-** Long Press **
+**Long Press**
 * Ok        : Auto setup voltage and frequency
 * Rotary    : Go to menu
