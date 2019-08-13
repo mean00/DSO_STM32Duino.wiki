@@ -20,8 +20,7 @@ The triggering mode can be rising/falling/both/run.
 Run means "whatever is there". 
 As a result, even in single shot mode, when "Run" is selected, the capture will stop immediately.
 
-Example : 
-[[wiki/trigger.jpg]]
-
+**Example : **
+![Trigger](wiki/trigger.jpg)
 In that example, the trigger mode was set to UP (Rising edge) and the trigger value at 1v.
 The capture mode was single shot. As soon as the signal went above 1v the capture stopped.
