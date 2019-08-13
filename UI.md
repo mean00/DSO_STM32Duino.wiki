@@ -20,7 +20,7 @@ The triggering mode can be rising/falling/both/run.
 Run means "whatever is there". 
 As a result, even in single shot mode, when "Run" is selected, the capture will stop immediately.
 
-**Example : **
+**Example :**
 
 ![Trigger](/mean00/DSO_STM32Duino/raw/master/wiki/trigger.jpg?raw=true "trigger")
 In that example, the trigger mode was set to UP (Rising edge) and the trigger value at 1v.
