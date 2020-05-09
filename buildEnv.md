@@ -19,6 +19,7 @@ Checkout the project and fetch the submodules if you didnt use --recurse-submodu
 edit platformConfig to point to your toolchain / Arduino installation
 
 SET(PLATFORM_TOOLCHAIN_PATH "/home/fx/.arduino15/packages/arduino/tools/arm-none-eabi-gcc/4.8.3-2014q1/bin/")
+
 SET(ARDUINO_SDK_PATH "/c/dev/Arduino")
 
 `mkdir build`
