@@ -1,7 +1,7 @@
 ## USB vs Vanilla
 The code can be built for 4 versions :
 1.  Vanilla : Using the default hardware, the rotary encoder is unresponsive, because the rotary encoder pins are shared with the screen. When the screen is refreshed, you lose some rotations.
-2.  USB : In that setup the rotary encoder is connected to the uart PINS (RX/TX) and usb is activated
+2.  USB : In that setup the rotary encoder is connected to the PB14/PB15 PINS  and usb is activated
 3. Vanilla + GD32F303
 4  USB + GD32F303
 
