@@ -25,13 +25,10 @@ Checkout the project and fetch the submodules if you didnt use --recurse-submodu
 
 `git submodule update --init`
 
-edit CMakeLists to point to your path (PLATFORM_PATH & TOOLCHAIN_PATH) or specify them through cmake (see later)
-
-i.e. the default values are
-
-SET(PLATFORM_PATH "/home/fx/Arduino/hardware/arduino/")
+edit platformConfig to point to your toolchain / Arduino installation
 
 SET(PLATFORM_TOOLCHAIN_PATH "/home/fx/.arduino15/packages/arduino/tools/arm-none-eabi-gcc/4.8.3-2014q1/bin/")
+SET(ARDUINO_SDK_PATH "/c/dev/Arduino")
 
 `mkdir build`
 
@@ -42,8 +39,7 @@ SET(PLATFORM_TOOLCHAIN_PATH "/home/fx/.arduino15/packages/arduino/tools/arm-none
 with OPTIONS
 
 * -DDUSE_VANILLA_HW=True  if you have the vanilla hardware, else the USB version will be built
-* -DPLATFORM_PATH=xxxx -DPLATFORM_TOOLCHAIN_PATH=yyyy  if you want to specify the paths without changing the cmakelists
-
+* -DDUSE_GD32F303=False, else the STM32F103 version will be built. The STM32F103 is the one you have when you buy a DSO Shell
 `make`
 
 you should have a dso150_usb.elf or dso150_vanilla.elf depending which flavor you chose
