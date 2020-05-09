@@ -32,6 +32,7 @@ with OPTIONS
 
 * -DDUSE_VANILLA_HW=True  if you have the vanilla hardware, else the USB version will be built. Default=USB
 * -DDUSE_GD32F303=False, else the STM32F103 version will be built. The STM32F103 is the one you have when you buy a DSO Shell. Default=GD32F303!
+
 `make`
 
 Uou should have a Dso150_GD32F303_usb.elf,Dso150_GD32F303_vanilla.elf ,Dso150_STM32F103_usb.elf or Dso150_STM32F103_vanilla.elf depending which flavor you chose.
