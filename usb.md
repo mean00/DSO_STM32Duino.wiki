@@ -17,7 +17,9 @@ The USB mod is actually made of 2 separate modifications :
 
 The USB part is described here [blog2](http://goingbacktoelectronic.blogspot.com/2019/01/dso-shell-micro-usb-mod.html)
 
+Cut the 2 pins on the left from below (the ones in red):
+![Rotary1](https://github.com/mean00/DSO_STM32Duino/blob/master/wiki/rot2b.jpg)
 
-The rotary encoder is as follows :
-![Rotary](https://github.com/mean00/DSO_STM32Duino/blob/master/wiki/rot1.jpg)
+The rotary encoder is as follows, connect left and right (white and green) to PB14 and PB15 :
+![Rotary2](https://github.com/mean00/DSO_STM32Duino/blob/master/wiki/rot1.jpg)
 
