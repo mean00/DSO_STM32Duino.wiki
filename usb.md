@@ -19,4 +19,5 @@ The USB part is described here [blog2](http://goingbacktoelectronic.blogspot.com
 
 
 The rotary encoder is as follows :
-![screenshot](wiki/rot1.jpg?raw=true "front")
+![Rotary](https://github.com/mean00/DSO_STM32Duino/blob/master/wiki/rot1.jpg)
+
