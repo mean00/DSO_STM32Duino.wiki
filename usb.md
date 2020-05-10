@@ -1,4 +1,5 @@
 ## USB vs Vanilla
+### Versions
 The code can be built for 4 versions :
 1.  Vanilla : Using the default hardware, the rotary encoder is unresponsive, because the rotary encoder pins are shared with the screen. When the screen is refreshed, you lose some rotations.
 2.  USB : In that setup the rotary encoder is connected to the PB14/PB15 PINS  and usb is activated
@@ -16,6 +17,8 @@ The USB mod is actually made of 2 separate modifications :
 * Connect USB : You can skip that one, it is not really needed
 
 The USB part is described here [blog2](http://goingbacktoelectronic.blogspot.com/2019/01/dso-shell-micro-usb-mod.html)
+
+### Rotary change
 
 Cut the 2 pins on the left from below (the ones in red):
 ![Rotary1](https://github.com/mean00/DSO_STM32Duino/blob/master/wiki/rot2b.jpg)
