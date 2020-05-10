@@ -20,6 +20,6 @@ The USB part is described here [blog2](http://goingbacktoelectronic.blogspot.com
 Cut the 2 pins on the left from below (the ones in red):
 ![Rotary1](https://github.com/mean00/DSO_STM32Duino/blob/master/wiki/rot2b.jpg)
 
-The rotary encoder is as follows, connect left and right (white and green) to PB14 and PB15 :
+Connect left and right (white and green) to PB14 and PB15 :
 ![Rotary2](https://github.com/mean00/DSO_STM32Duino/blob/master/wiki/rot1.jpg)
 
