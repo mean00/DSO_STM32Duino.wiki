@@ -11,10 +11,12 @@ The GD32F303 is much better :
 * Running at 96 Mhz it is almost twice as fast
 * The ADC frequencies have more values, giving better sampling without dropping/duplicating samples
 
+The USB mod is actually made of 2 separate modifications : 
+* Rotary change : I strongly suggest to do it, it really makes the unit work better
+* Connect USB : You can skip that one, it is not really needed
 
-If you can do the mod, the usb version is much better. The rotary is now responsive.
+The USB part is described here [blog2](http://goingbacktoelectronic.blogspot.com/2019/01/dso-shell-micro-usb-mod.html)
 
-See here for details : [blog](http://goingbacktoelectronic.blogspot.com/2019/01/dso-shell-rewired-rotary-encoder-buttons.html) and [blog2](http://goingbacktoelectronic.blogspot.com/2019/01/dso-shell-micro-usb-mod.html)
 
-NB: I added on top of that a small hw debouncer for high speed rotary movement, not really needed for low speed
-
+The rotary encoder is as follows :
+![screenshot](wiki/rot1.jpg?raw=true "front")
