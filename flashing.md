@@ -41,7 +41,7 @@ convert the elf to bin
 
 `st-flash write pb7_nowait.bin 0x8000000`
 
-`st-flash write Dso150.bin     0x8200000`
+`st-flash write Dso150.bin     0x8002000`
 
 ## Reverting to vanilla/stock formware (STLink v2)
 Download firmware from jyetech and unzip it
