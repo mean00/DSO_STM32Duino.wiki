@@ -11,10 +11,11 @@ The code can be built for 4 versions :
 The GD32F303 is much better : 
 * Running at 96 Mhz it is almost twice as fast
 * The ADC frequencies have more values, giving better sampling without dropping/duplicating samples
+* The GD32F303 has a hardware FPU
 
 The USB mod is actually made of 2 separate modifications : 
 * Rotary change : I strongly suggest to do it, it really makes the unit work better
-* Connect USB : You can skip that one, it is not really needed
+* Connect USB : You can skip that one, it is not really needed, and not used at the moment.
 
 The USB part is described here [blog2](http://goingbacktoelectronic.blogspot.com/2019/01/dso-shell-micro-usb-mod.html)
 
