@@ -1,11 +1,6 @@
 
 # Flashing
-There are 2 files to flash :+1:
-* The bootloader : Any bluepill bootloader will do, i've uploaded one in the download section (pb7_nowait.elf)
-You only need to do it once
-* The firmware itself
-
-If you did the usb mod, you can probably do a firmware upgrade through usb later on.
+/!\ Starting with 1.06 there is only one file to flash, there is no longer a bootloader.
 
 ## Power supply warning (important!)
 
@@ -39,9 +34,7 @@ convert the elf to bin
 
 `arm-none-eabi-objcopy -Obinary Dso150.elf Dso150.bin`
 
-`st-flash write pb7_nowait.bin 0x8000000`
-
-`st-flash write Dso150.bin     0x8002000`
+`st-flash write Dso150.bin     0x8000000`
 
 ## Reverting to vanilla/stock formware (STLink v2)
 Download firmware from jyetech and unzip it
