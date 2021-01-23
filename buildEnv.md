@@ -31,10 +31,11 @@ SET(ARDUINO_SDK_PATH "/c/dev/Arduino")
 with OPTIONS
 
 * -DDUSE_VANILLA_HW=True  if you have the vanilla hardware, else the USB version will be built. Default=USB
-* -DDUSE_GD32F303=False, else the STM32F103 version will be built. The STM32F103 is the one you have when you buy a DSO Shell. Default=GD32F303!
+* -DDUSE_GD32F303=True, to build for GD32F303, default is STM32F103
+* -DMCU_SPEED=128000000, overclock STM132 to 128 Mhz **only for stm32**
 
 `make`
 
-Uou should have a Dso150_GD32F303_usb.elf,Dso150_GD32F303_vanilla.elf ,Dso150_STM32F103_usb.elf or Dso150_STM32F103_vanilla.elf depending which flavor you chose.
+You should have a Dso150_GD32F303_usb.elf,Dso150_GD32F303_vanilla.elf ,Dso150_STM32F103_usb.elf or Dso150_STM32F103_vanilla.elf depending which flavor you chose.
 
 _
