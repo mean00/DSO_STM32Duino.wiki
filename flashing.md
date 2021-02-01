@@ -23,9 +23,13 @@ Reboot, you should see the splash screen
 
 
 ## Flashing with stlink v2
-convert the elf to bin
 
+Download the stlink utilities ( as of now https://github.com/stlink-org/stlink/releases/tag/v1.6.1 )
+Take the **stlink-1.6.1-x86_64-w64-mingw32.zip** version if you are running a recent windows (64 bits).
+
+convert the elf to bin if needed
 `arm-none-eabi-objcopy -Obinary Dso150.elf Dso150.bin`
+
 
 `st-flash write Dso150.bin     0x8000000`
 
