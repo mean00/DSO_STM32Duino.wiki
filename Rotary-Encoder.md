@@ -1,4 +1,4 @@
-## USB vs Vanilla
+## Mod vs Vanilla
 ### Versions
 The code can be built for 4 versions :
 1.  Vanilla : Using the default hardware, the rotary encoder is unresponsive, because the rotary encoder pins are shared with the screen. When the screen is refreshed, you lose some rotations.
