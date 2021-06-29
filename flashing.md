@@ -44,4 +44,5 @@ Power the board through SWD, dont switch it on !
 
 You shouldnt have issue with serial number as we dont modify the e2prom, but i'm not 100% sure
 
-
+/!\ If you use serial link to flash the firmware, be sure to disable the watchdog.
+Flashing it twice might also work (dont know why)
